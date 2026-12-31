@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jsbeautifier
-  version: "2.0.3"
+  version: "2.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/jsbeautifier-${{ version }}.tar.gz
-  sha256: 9579d4e9dbaa00383f3efdff4c98c8140bb85ba319398e8b97cdaba27abd6ba3
+  sha256: 4efabe5c228f4c97f5ee6ca0a9c5699cc8bbf46e0858954621621ac43ac472ff
 
 build:
   number: 0
